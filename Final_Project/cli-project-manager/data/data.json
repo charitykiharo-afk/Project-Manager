@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Charity",
+    "projects": [
+      {
+        "title": "python",
+        "owner": "Charity",
+        "tasks": []
+      },
+      {
+        "title": "Python CLI Project",
+        "owner": "Charity",
+        "tasks": [
+          {
+            "title": "Write tests",
+            "contributors": [
+              "Charity",
+              "Alex"
+            ],
+            "completed": false,
+            "created_at": "2026-06-12T10:17:38"
+          }
+        ]
+      }
+    ]
+  }
+]
